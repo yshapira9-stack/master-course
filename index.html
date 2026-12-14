@@ -15,7 +15,7 @@
 <footer class="footer"><div class="wrap"><span>My Art Studio | מצורף למקצוען</span><span>בהנחיית יניב שפירא · בית הספר לצורפות בתל אביב</span></div></footer><div class="mobile-cta"><a class="btn" href="#register">לפרטים והרשמה</a><a class="btn outline" href="tel:0733332123">חיוג לסטודיו</a></div>
 <script>
 // Set to verified studio WhatsApp number in international digits (972...) for direct routing.
-const WHATSAPP_NUMBER = '972526935619';
+const WHATSAPP_NUMBER = '972539213320';
 const form=document.getElementById('leadForm');const status=document.getElementById('status');
 function leadMessage(){const d=new FormData(form);return ['שלום, אשמח לקבל פרטים על קורס מצורף למקצוען.','שם: '+d.get('fullName').trim(),'טלפון: '+d.get('phone').trim(),'ניסיון בצורפות: '+d.get('experience'),d.get('message').trim()?'שאלה: '+d.get('message').trim():''].filter(Boolean).join('\n');}
 if(WHATSAPP_NUMBER){document.getElementById('formHint').textContent='וואטסאפ ייפתח עם הודעה מוכנה לסטודיו. יש ללחוץ על שליחה כדי להעביר את הפרטים. הפרטים אינם נשמרים באתר.';}
